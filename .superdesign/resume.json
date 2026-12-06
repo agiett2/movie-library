@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "targets": {
+    "/": {
+      "targetKind": "existing-ui",
+      "projectId": "8adcb0e3-5ba3-4287-ad96-0597ec6a06ea",
+      "baselineDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+      "activeDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+      "designSystemPath": ".superdesign/design-system.md",
+      "referenceIds": [
+        "1e7f2d65-154d-4ba7-a5d2-277ed80adee6"
+      ],
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "src/app/app.component.html",
+        "src/app/app.component.scss",
+        "src/app/components/home/home.component.html",
+        "src/app/components/home/home.component.scss",
+        "src/styles.scss"
+      ],
+      "fingerprints": {
+        ".superdesign/design-system.md": "339f96b55bd7694e965b27547b68234445360fdc001e7861f897595a501a66dd",
+        "src/app/app.component.html": "246ae328a36ec6acc63ee1e788265655338801b23f7864d717692dd07a2fe428",
+        "src/app/app.component.scss": "ecf3b5982607ebad645021c584a042ae7ce0e382f47005f083e6de34ce127d97",
+        "src/app/components/home/home.component.html": "26306acc35ffb2b8a7e26e5530d194d7fbd376bc8d5ee322ac6938761ce8bde5",
+        "src/app/components/home/home.component.scss": "501dd4f5e98d124c241442fb1ce8c98052e230f6d5384d71fd2ee04a37372a5b",
+        "src/styles.scss": "4f6e3d9bdfde12194be96f6c23b7edd66a2f194d556739e955ac7270ad547fd7"
+      },
+      "components": [],
+      "drafts": {
+        "1c64120a-1c99-4d1b-b01a-32fcb112ea60": {
+          "title": "Movie Library - Updated Home",
+          "visualDirection": "Netflix browse with TMDB stills and hover cards",
+          "currentVersion": 3
+        }
+      },
+      "updatedAt": "2026-12-06T15:48:17Z"
+    },
+    "/search": {
+      "targetKind": "new-ui",
+      "projectId": "8adcb0e3-5ba3-4287-ad96-0597ec6a06ea",
+      "activeDraftId": "deaff500-cd41-4039-adb1-5d7642342944",
+      "sourceTarget": "/",
+      "sourceDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+      "designSystemPath": ".superdesign/design-system.md",
+      "referenceIds": [
+        "4777e622-6164-490a-997b-1ae5c809b30a"
+      ],
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "src/app/app.component.html",
+        "src/app/app.component.scss",
+        "src/app/components/search/search.component.html",
+        "src/app/components/search/search.component.scss",
+        "src/app/components/movie-details/movie-details.component.html",
+        "src/app/components/movie-details/movie-details.component.scss",
+        "src/styles.scss"
+      ],
+      "fingerprints": {
+        ".superdesign/design-system.md": "339f96b55bd7694e965b27547b68234445360fdc001e7861f897595a501a66dd",
+        "src/app/app.component.html": "246ae328a36ec6acc63ee1e788265655338801b23f7864d717692dd07a2fe428",
+        "src/app/app.component.scss": "ecf3b5982607ebad645021c584a042ae7ce0e382f47005f083e6de34ce127d97",
+        "src/app/components/search/search.component.html": "2d7b4d06bc42cbcdff460326f7e6e474fefabd45eaabf6e3273f9a2e8248b4ac",
+        "src/app/components/search/search.component.scss": "7134377e21b6922ce6be262d3678372901b85032199e0f08b43ff52def3d1e60",
+        "src/app/components/movie-details/movie-details.component.html": "b5e5514eaf74effa25ccf9004635b72eeff764e0a340652caa25ba5ee5d0f5b4",
+        "src/app/components/movie-details/movie-details.component.scss": "1229522051538b4e88829ca5b2c253464ae3803dd05ce0e28db2575f326b0af1",
+        "src/styles.scss": "4f6e3d9bdfde12194be96f6c23b7edd66a2f194d556739e955ac7270ad547fd7"
+      },
+      "components": [],
+      "drafts": {
+        "deaff500-cd41-4039-adb1-5d7642342944": {
+          "title": "Movie Library - Search",
+          "visualDirection": "Netflix search grid for Inception with hover cards",
+          "parentDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+          "currentVersion": 1
+        }
+      },
+      "updatedAt": "2026-12-06T15:48:17Z"
+    },
+    "/movie/:id": {
+      "targetKind": "new-ui",
+      "projectId": "8adcb0e3-5ba3-4287-ad96-0597ec6a06ea",
+      "activeDraftId": "5cd4fb69-a0c0-4f57-b9ef-c18623956fac",
+      "sourceTarget": "/",
+      "sourceDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+      "designSystemPath": ".superdesign/design-system.md",
+      "referenceIds": [
+        "39618601-7001-488f-8479-7b52cc674bd6"
+      ],
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "src/app/app.component.html",
+        "src/app/app.component.scss",
+        "src/app/components/search/search.component.html",
+        "src/app/components/search/search.component.scss",
+        "src/app/components/movie-details/movie-details.component.html",
+        "src/app/components/movie-details/movie-details.component.scss",
+        "src/styles.scss"
+      ],
+      "fingerprints": {
+        ".superdesign/design-system.md": "339f96b55bd7694e965b27547b68234445360fdc001e7861f897595a501a66dd",
+        "src/app/app.component.html": "246ae328a36ec6acc63ee1e788265655338801b23f7864d717692dd07a2fe428",
+        "src/app/app.component.scss": "ecf3b5982607ebad645021c584a042ae7ce0e382f47005f083e6de34ce127d97",
+        "src/app/components/search/search.component.html": "2d7b4d06bc42cbcdff460326f7e6e474fefabd45eaabf6e3273f9a2e8248b4ac",
+        "src/app/components/search/search.component.scss": "7134377e21b6922ce6be262d3678372901b85032199e0f08b43ff52def3d1e60",
+        "src/app/components/movie-details/movie-details.component.html": "b5e5514eaf74effa25ccf9004635b72eeff764e0a340652caa25ba5ee5d0f5b4",
+        "src/app/components/movie-details/movie-details.component.scss": "1229522051538b4e88829ca5b2c253464ae3803dd05ce0e28db2575f326b0af1",
+        "src/styles.scss": "4f6e3d9bdfde12194be96f6c23b7edd66a2f194d556739e955ac7270ad547fd7"
+      },
+      "components": [],
+      "drafts": {
+        "5cd4fb69-a0c0-4f57-b9ef-c18623956fac": {
+          "title": "Movie title",
+          "visualDirection": "Netflix title page for Inception with cast and more-like-this hover row",
+          "parentDraftId": "1c64120a-1c99-4d1b-b01a-32fcb112ea60",
+          "currentVersion": 1
+        }
+      },
+      "updatedAt": "2026-12-06T15:48:17Z"
+    }
+  }
+}
