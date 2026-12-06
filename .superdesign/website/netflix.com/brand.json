@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "url": "https://www.netflix.com",
+    "title": "Netflix - Watch TV Shows Online, Watch Movies Online",
+    "description": "Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more.",
+    "language": "en",
+    "viewport": "width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0",
+    "themeColor": null,
+    "ogImage": null,
+    "ogTitle": "Netflix - Watch TV Shows Online, Watch Movies Online",
+    "ogDescription": "Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more."
+  },
+  "theme": {
+    "mode": "dark",
+    "bodyBackground": "#000000",
+    "isDark": true,
+    "confidence": 0.9
+  },
+  "brand": {
+    "name": "Netflix",
+    "favicon": {
+      "href": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico",
+      "type": null
+    }
+  },
+  "colors": {
+    "dominant": [
+      {
+        "hex": "#ffffff",
+        "ratio": 0.539
+      },
+      {
+        "hex": "#000000",
+        "ratio": 0.375
+      },
+      {
+        "hex": "#333333",
+        "ratio": 0.045
+      },
+      {
+        "hex": "#555555",
+        "ratio": 0.008
+      },
+      {
+        "hex": "#414141",
+        "ratio": 0.008
+      },
+      {
+        "hex": "#3860be",
+        "ratio": 0.006
+      },
+      {
+        "hex": "#e50914",
+        "ratio": 0.003
+      },
+      {
+        "hex": "#232323",
+        "ratio": 0.003
+      },
+      {
+        "hex": "#808080",
+        "ratio": 0.003
+      },
+      {
+        "hex": "#2d2d2d",
+        "ratio": 0.002
+      },
+      {
+        "hex": "#c1c1c1",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#32ae88",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#f4f4f4",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#707070",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#bbbbbb",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#161616",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#192247",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#210e17",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#d8d8d8",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#d7d7d7",
+        "ratio": 0.001
+      },
+      {
+        "hex": "#461518",
+        "ratio": 0
+      },
+      {
+        "hex": "#468254",
+        "ratio": 0
+      },
+      {
+        "hex": "#6f181d",
+        "ratio": 0
+      },
+      {
+        "hex": "#4061e7",
+        "ratio": 0
+      },
+      {
+        "hex": "#261733",
+        "ratio": 0
+      },
+      {
+        "hex": "#151a3f",
+        "ratio": 0
+      },
+      {
+        "hex": "#303030",
+        "ratio": 0
+      },
+      {
+        "hex": "#3f3f3f",
+        "ratio": 0
+      },
+      {
+        "hex": "#393939",
+        "ratio": 0
+      },
+      {
+        "hex": "#2f2f2f",
+        "ratio": 0
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background",
+        "source": "computed"
+      },
+      {
+        "hex": "#000000",
+        "role": "foreground",
+        "source": "computed"
+      },
+      {
+        "hex": "#e50914",
+        "role": "primary",
+        "source": "heuristic"
+      },
+      {
+        "hex": "#4061e7",
+        "role": "secondary",
+        "source": "heuristic"
+      },
+      {
+        "hex": "#32ae88",
+        "role": "accent",
+        "source": "heuristic"
+      },
+      {
+        "hex": "#555555",
+        "role": "neutral",
+        "source": "heuristic"
+      }
+    ],
+    "cssVariables": {
+      "--hcw--local-design--Select-Border": "#808080",
+      "--hcw--local-design--Select-BorderDisabled": "#808080",
+      "--hcw--local-design--Select-BorderError": "#eb3942",
+      "--hcw--local-design--Select-BorderSuccess": "#2bb871",
+      "--hcw--local-design--Select-BorderWarning": "#d89d31",
+      "--hcw--local-design--Select-DescriptionForeground": "#ffffff",
+      "--hcw--local-design--Select-Foreground": "#ffffff",
+      "--hcw--local-design--Select-ForegroundDisabled": "#ffffff",
+      "--hcw--local-design--Select-LabelForeground": "#ffffff",
+      "--hcw--local-design--Select-LabelForegroundDisabled": "#ffffff",
+      "--hcw--local-design--Select-MessageForegroundError": "#eb3942",
+      "--hcw--local-design--Select-MessageForegroundSuccess": "#2bb871",
+      "--hcw--local-design--Select-MessageForegroundWarning": "#d89d31",
+      "--hcw--local-design--Select-Surface": "#161616",
+      "--hcw--local-design--Select-SurfaceDisabled": "#161616",
+      "--hcw--focus-ring--color-default": "#a9a9a9",
+      "--hcw--focus-ring--color": "#ffffff",
+      "--hcw--local-design--Button-Border": "#000000",
+      "--hcw--local-design--Button-BorderDisabled": "#000000",
+      "--hcw--local-design--Button-BorderHovered": "#000000",
+      "--hcw--local-design--Button-BorderPressed": "#000000",
+      "--hcw--local-design--Button-Foreground": "#ffffff",
+      "--hcw--local-design--Button-ForegroundDisabled": "#ffffff",
+      "--hcw--local-design--Button-ForegroundPressed": "#ffffff",
+      "--hcw--local-design--Button-Surface": "#e50914",
+      "--hcw--local-design--Button-SurfaceDisabled": "#e50914",
+      "--hcw--local-design--Button-SurfaceHovered": "#c11119",
+      "--hcw--local-design--Button-SurfacePressed": "#99161d",
+      "--hcw--local-design--Text-Foreground": "#ffffff",
+      "--hcw--local-design--Input-Border": "#808080",
+      "--hcw--local-design--Input-BorderDisabled": "#808080",
+      "--hcw--local-design--Input-BorderError": "#eb3942",
+      "--hcw--local-design--Input-BorderSuccess": "#2bb871",
+      "--hcw--local-design--Input-BorderWarning": "#d89d31",
+      "--hcw--local-design--Input-DescriptionForeground": "#ffffff",
+      "--hcw--local-design--Input-Foreground": "#ffffff",
+      "--hcw--local-design--Input-ForegroundDisabled": "#ffffff",
+      "--hcw--local-design--Input-LabelForeground": "#ffffff",
+      "--hcw--local-design--Input-LabelForegroundDisabled": "#ffffff",
+      "--hcw--local-design--Input-MessageForegroundError": "#eb3942",
+      "--hcw--local-design--Input-MessageForegroundSuccess": "#2bb871",
+      "--hcw--local-design--Input-MessageForegroundWarning": "#d89d31",
+      "--hcw--local-design--Input-Surface": "#161616",
+      "--hcw--local-design--Input-SurfaceDisabled": "#161616",
+      "--hcw--local-design--Accordion-HeadlineForeground": "#ffffff",
+      "--hcw--local-design--Accordion-HeadlineSurface": "#2d2d2d",
+      "--hcw--local-design--Accordion-HeadlineSurfaceHovered": "#414141",
+      "--hcw--local-design--Accordion-PanelForeground": "#ffffff",
+      "--hcw--local-design--Accordion-PanelSurface": "#2d2d2d"
+    },
+    "gradients": [
+      {
+        "css": "radial-gradient(11% 56% at 17% 50%, rgb(70, 21, 24) 0%, rgba(0, 0, 0, 0) 100%)",
+        "sampleColors": [
+          "#461518",
+          "#000000"
+        ]
+      },
+      {
+        "css": "radial-gradient(11% 56% at 83% 50%, rgb(70, 21, 24) 0%, rgba(0, 0, 0, 0) 100%)",
+        "sampleColors": [
+          "#461518",
+          "#000000"
+        ]
+      },
+      {
+        "css": "linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgb(111, 24, 29) 50%, rgba(0, 0, 0, 0) 100%)",
+        "sampleColors": [
+          "#000000",
+          "#6f181d"
+        ]
+      },
+      {
+        "css": "linear-gradient(rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.79) 8.333%, rgba(0, 0, 0, 0.757) 16.67%, rgba(0, 0, 0, 0.7) 25%, rgba(0, 0, 0, 0.624) 33.33%, rgba(0, 0, 0, 0.52) 41.67%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.28) 58.33%, rgba(0, 0, 0, 0.176) 66.67%, rgba(0, 0, 0, 0.1) 75%, rgba(0, 0, 0, 0.043) 83.33%, rgba(0, 0, 0, 0.01) 91.67%, rgba(0, 0, 0, 0) 100%)",
+        "sampleColors": [
+          "#000000"
+        ]
+      },
+      {
+        "css": "linear-gradient(360deg, rgba(0, 0, 0, 0.85) 8%, rgba(0, 0, 0, 0.847) 15.67%, rgba(0, 0, 0, 0.835) 23.33%, rgba(0, 0, 0, 0.82) 31%, rgba(0, 0, 0, 0.796) 38.67%, rgba(0, 0, 0, 0.765) 46.33%, rgba(0, 0, 0, 0.725) 54%, rgba(0, 0, 0, 0.686) 61.67%, rgba(0, 0, 0, 0.655) 69.33%, rgba(0, 0, 0, 0.63) 77%, rgba(0, 0, 0, 0.616) 84.67%, rgba(0, 0, 0, 0.604) 92.33%, rgba(0, 0, 0, 0.6) 100%)",
+        "sampleColors": [
+          "#000000"
+        ]
+      },
+      {
+        "css": "radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%)",
+        "sampleColors": [
+          "#4061e7",
+          "#000000"
+        ]
+      },
+      {
+        "css": "linear-gradient(91deg, rgb(38, 23, 51), rgb(21, 26, 63))",
+        "sampleColors": [
+          "#261733",
+          "#151a3f"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "status": "unconfirmed",
+    "reason": "confirm_failed",
+    "best": null,
+    "candidates": [
+      {
+        "selector": "img",
+        "href": "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/logos/static/powered_by_logo.svg",
+        "type": "svg",
+        "width": 568,
+        "height": 53,
+        "svgContent": null,
+        "colors": [],
+        "isLight": false,
+        "isDark": false,
+        "needsDarkBackground": false,
+        "needsLightBackground": false,
+        "ownership": "third-party"
+      },
+      {
+        "selector": "img",
+        "href": "https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production_2026-11-30/consent/87b6a5c0-0104-4e96-a291-092c11350111/019ae4b5-d8fb-7693-90ba-7a61d24a8837/logos/dd6b162f-1a32-456a-9cfe-897231c7763c/4345ea78-053c-46d2-b11e-09adaef973dc/Netflix_Logo_PMS.png",
+        "type": "png",
+        "width": 1801,
+        "height": 756,
+        "svgContent": null,
+        "colors": [],
+        "isLight": false,
+        "isDark": false,
+        "needsDarkBackground": false,
+        "needsLightBackground": false,
+        "ownership": "third-party"
+      },
+      {
+        "selector": "img.default-ltr-iqcdef-cache-lsmm1l",
+        "href": "https://occ.a.nflxso.net/dnmt/api/v6/iL4oJVDYZ8KLSrJ6eG2OwtghbfQ/AAAAAfvXMV3j5jJJXHjWo2Gzv6WgejyykrPhC9EcFZUmNc8K7TEnKH0bpu6QcY6xacpJ3nIGLg_23K6IhF5es11UpRhFBqmonagG17QKc71Yo5VREDM2ZMZ4AHKOnEIPj8i5NEON31iYaZQ.svg",
+        "type": "svg",
+        "width": 370,
+        "height": 100,
+        "svgContent": null,
+        "colors": [],
+        "isLight": false,
+        "isDark": false,
+        "needsDarkBackground": false,
+        "needsLightBackground": false,
+        "ownership": "third-party",
+        "headerScoped": true
+      }
+    ]
+  },
+  "fonts": {
+    "computed": [
+      {
+        "family": "sans-serif",
+        "weights": [
+          "400"
+        ],
+        "source": "web"
+      },
+      {
+        "family": "\"Netflix Sans\", \"Helvetica Neue\", \"Segoe UI\", Roboto, Ubuntu, sans-serif",
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ],
+        "source": "web"
+      }
+    ],
+    "baseSizePx": 16
+  },
+  "confidence": {
+    "colorExtraction": 0.9,
+    "logoDetection": 0.2,
+    "fontDetection": 0.8
+  },
+  "screenshot": null,
+  "assets": {}
+}
